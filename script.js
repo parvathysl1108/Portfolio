@@ -74,7 +74,7 @@ navItems.forEach(link => {
     link.addEventListener("click", () => {
 
         const navbarMenu =
-            document.querySelector("#mainNavbar");
+            document.querySelector("#portfolioNavbar");
 
         if (navbarMenu.classList.contains("show")) {
 

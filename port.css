@@ -65,7 +65,7 @@ section {
 /* =====================================================
    NAVBAR
 ===================================================== */
-
+/* 
 .navbar {
 
     padding: 18px 0;
@@ -184,8 +184,437 @@ section {
 
     box-shadow: none;
 
+} */
+
+/* =====================================================
+   FLOATING NAVBAR
+===================================================== */
+
+.floating-navbar {
+
+    position: fixed;
+
+    top: 20px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: min(1180px, calc(100% - 40px));
+
+    padding: 9px 10px;
+
+    background: rgba(9, 19, 22, 0.82);
+
+    backdrop-filter: blur(20px);
+
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,0.09);
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 15px 45px rgba(0,0,0,0.25);
+
+    z-index: 9999;
+
 }
 
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.floating-navbar .navbar-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 0;
+
+    color: white;
+
+}
+
+
+.brand-logo {
+
+    width: 38px;
+
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: var(--accent);
+
+    color: var(--bg);
+
+    font-family: var(--font-display);
+
+    font-weight: 700;
+
+    font-size: 17px;
+
+}
+
+
+.brand-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    line-height: 1;
+
+}
+
+
+.brand-text span {
+
+    color: #f4f7f6;
+
+    font-family: var(--font-display);
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+}
+
+
+.brand-text small {
+
+    color: var(--muted-dark);
+
+    font-size: 6px;
+
+    letter-spacing: 1.5px;
+
+    margin-top: 5px;
+
+}
+
+
+/* =====================================================
+   NAVIGATION LINKS
+===================================================== */
+
+.floating-navbar .navbar-nav {
+
+    gap: 5px;
+
+}
+
+
+.floating-navbar .nav-link {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #81908f !important;
+
+    font-size: 11px;
+
+    padding: 10px 13px !important;
+
+    margin: 0;
+
+    border-radius: 7px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.floating-navbar .nav-link span {
+
+    color: #4e6260;
+
+    font-size: 7px;
+
+    transition: 0.3s;
+
+}
+
+
+.floating-navbar .nav-link:hover {
+
+    color: white !important;
+
+    background: rgba(255,255,255,0.04);
+
+}
+
+
+.floating-navbar .nav-link:hover span {
+
+    color: var(--accent);
+
+}
+
+
+.floating-navbar .nav-link.active {
+
+    color: var(--accent) !important;
+
+    background: rgba(103,213,197,0.08);
+
+}
+
+
+.floating-navbar .nav-link.active span {
+
+    color: var(--accent);
+
+}
+
+
+/* small active line */
+
+.floating-navbar .nav-link.active::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 3px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 4px;
+
+    height: 4px;
+
+    background: var(--accent);
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 8px var(--accent);
+
+}
+
+
+/* =====================================================
+   RIGHT SIDE
+===================================================== */
+
+.nav-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+
+.availability {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #72817f;
+
+    font-size: 9px;
+
+}
+
+
+.availability span {
+
+    width: 6px;
+
+    height: 6px;
+
+    background: var(--accent);
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 8px var(--accent);
+
+}
+
+
+/* =====================================================
+   CONTACT BUTTON
+===================================================== */
+
+.nav-contact {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 15px;
+
+    border-radius: 7px;
+
+    background: var(--accent);
+
+    color: var(--bg);
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+
+}
+
+
+.nav-contact:hover {
+
+    background: #8ae5d8;
+
+    color: var(--bg);
+
+    transform: translateY(-2px);
+
+}
+
+
+.nav-contact i {
+
+    font-size: 11px;
+
+}
+
+
+/* =====================================================
+   MOBILE TOGGLER
+===================================================== */
+
+.floating-navbar .navbar-toggler {
+
+    border: 1px solid var(--border);
+
+    border-radius: 7px;
+
+    padding: 7px 10px;
+
+    color: var(--accent);
+
+}
+
+
+.floating-navbar .navbar-toggler:focus {
+
+    box-shadow: none;
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 991px) {
+
+    .floating-navbar {
+
+        width: calc(100% - 24px);
+
+        top: 12px;
+
+        padding: 8px 10px;
+
+    }
+
+
+    .floating-navbar .navbar-collapse {
+
+        margin-top: 12px;
+
+        padding: 15px;
+
+        background: rgba(8,18,21,0.97);
+
+        border: 1px solid var(--border);
+
+        border-radius: 10px;
+
+    }
+
+
+    .floating-navbar .navbar-nav {
+
+        gap: 3px;
+
+    }
+
+
+    .floating-navbar .nav-link {
+
+        padding: 12px !important;
+
+    }
+
+
+    .floating-navbar .nav-link.active::after {
+
+        left: 15px;
+
+        bottom: 50%;
+
+        transform: translateY(50%);
+
+    }
+
+
+    .nav-right {
+
+        margin-top: 15px;
+
+        padding-top: 15px;
+
+        border-top: 1px solid var(--border);
+
+        justify-content: space-between;
+
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .brand-text small {
+
+        display: none;
+
+    }
+
+
+    .availability {
+
+        display: none;
+
+    }
+
+}
 
 /* =====================================================
    BUTTONS

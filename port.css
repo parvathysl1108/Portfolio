@@ -2382,3 +2382,30 @@ footer hr {
 .glow {
     pointer-events: none;
 }
+
+/* =====================================================
+   FIX SOCIAL LINKS ON MOBILE
+===================================================== */
+
+.social-links {
+    position: relative;
+    z-index: 50;
+}
+
+.social-links a {
+    position: relative;
+    z-index: 51;
+    pointer-events: auto;
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 5px;
+    cursor: pointer;
+}
+
+.contact-decoration {
+    pointer-events: none;
+}
+
+.contact-decoration span {
+    pointer-events: none;
+}
